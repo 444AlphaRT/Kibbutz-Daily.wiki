@@ -13,7 +13,7 @@
 
 ## 📄 מסמך הרכיבים הרשמיים  
 המסמך המלא נמצא כאן:  
-👉https://github.com/444AlphaRT/-.wiki.git
+👉https://github.com/444AlphaRT/Kibbutz-Daily/wiki
 ---
 
 <img width="2048" height="945" alt="image" src="https://github.com/user-attachments/assets/6ba80165-4c91-4fb6-b1e1-0546dd358d5c" />
